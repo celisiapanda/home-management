@@ -61,5 +61,14 @@
     "fulfilled": 0,
     "createdAt": "2026-11-29T18:23:39.083Z",
     "lastUpdatedAt": "2026-11-29T18:23:39.083Z"
+  },
+  {
+    "id": "shop-mx264y7w-cdp8z3wx",
+    "value": "سمن بقري من سترو",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-11-29T18:24:28.220Z",
+    "lastUpdatedAt": "2026-11-29T18:24:28.220Z"
   }
 ]
