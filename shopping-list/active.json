@@ -16,5 +16,14 @@
     "fulfilled": 0,
     "createdAt": "2026-10-08T16:47:39.930Z",
     "lastUpdatedAt": "2026-10-08T16:47:39.930Z"
+  },
+  {
+    "id": "shop-mx260r39-8m0fprxp",
+    "value": "زيت عباد",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-11-29T18:21:12.357Z",
+    "lastUpdatedAt": "2026-11-29T18:21:12.357Z"
   }
 ]
