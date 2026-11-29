@@ -52,5 +52,14 @@
     "fulfilled": 0,
     "createdAt": "2026-11-29T18:22:48.333Z",
     "lastUpdatedAt": "2026-11-29T18:22:48.333Z"
+  },
+  {
+    "id": "shop-mx263waz-wthtzjfo",
+    "value": "مكرونة اسباجتي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-11-29T18:23:39.083Z",
+    "lastUpdatedAt": "2026-11-29T18:23:39.083Z"
   }
 ]
