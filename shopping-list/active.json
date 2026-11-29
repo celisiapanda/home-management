@@ -25,5 +25,14 @@
     "fulfilled": 0,
     "createdAt": "2026-11-29T18:21:12.357Z",
     "lastUpdatedAt": "2026-11-29T18:21:12.357Z"
+  },
+  {
+    "id": "shop-mx261mgw-wx8q821a",
+    "value": "زيت قلي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-11-29T18:21:53.024Z",
+    "lastUpdatedAt": "2026-11-29T18:21:53.024Z"
   }
 ]
