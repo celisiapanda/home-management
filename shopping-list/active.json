@@ -1,21 +1,12 @@
 [
   {
     "id": "shop-muzrr3me-qoggiahi",
-    "value": "سكر",
+    "value": "مناديل سحب",
     "quantity": 1,
     "priority": 0,
     "fulfilled": 0,
     "createdAt": "2026-10-08T16:46:50.390Z",
-    "lastUpdatedAt": "2026-10-08T16:46:50.390Z"
-  },
-  {
-    "id": "shop-muzrs5ui-ya1p4bxf",
-    "value": "لبن",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-10-08T16:47:39.930Z",
-    "lastUpdatedAt": "2026-10-08T16:47:39.930Z"
+    "lastUpdatedAt": "2026-12-15T12:11:41.498Z"
   },
   {
     "id": "shop-mx262t59-isiijaaz",
@@ -42,15 +33,6 @@
     "priority": 0,
     "fulfilled": 0,
     "createdAt": "2026-12-05T18:32:26.069Z",
-    "lastUpdatedAt": "2026-12-05T18:32:26.069Z"
-  },
-  {
-    "id": "shop-mxar2j21-jpu30w7r",
-    "value": "بيض",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-12-05T18:32:36.601Z",
-    "lastUpdatedAt": "2026-12-05T18:32:36.601Z"
+    "lastUpdatedAt": "2026-12-15T12:10:31.373Z"
   }
 ]
