@@ -1,59 +1,5 @@
 [
   {
-    "id": "shop-muzrr3me-qoggiahi",
-    "value": "مناديل سحب",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-10-08T16:46:50.390Z",
-    "lastUpdatedAt": "2026-12-15T12:11:41.498Z"
-  },
-  {
-    "id": "shop-mx262t59-isiijaaz",
-    "value": "مناديل مطبخ",
-    "quantity": 1,
-    "priority": 1,
-    "fulfilled": 0,
-    "createdAt": "2026-11-29T18:22:48.333Z",
-    "lastUpdatedAt": "2026-12-15T12:19:57.844Z"
-  },
-  {
-    "id": "shop-mxonwf7d-z278qopl",
-    "value": "مسحوق اوتوماتيك ٣ ك",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-12-15T12:12:39.289Z",
-    "lastUpdatedAt": "2026-12-15T12:12:39.289Z"
-  },
-  {
-    "id": "shop-mxonyxls-f6h6eqi9",
-    "value": "مسحوق غسيل عادي اوكسي ١ ك",
-    "quantity": 1,
-    "priority": 1,
-    "fulfilled": 0,
-    "createdAt": "2026-12-15T12:14:36.448Z",
-    "lastUpdatedAt": "2026-12-15T12:20:19.583Z"
-  },
-  {
-    "id": "shop-mxonzdmm-xgkdetpk",
-    "value": "كلور ابيض",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-12-15T12:14:57.214Z",
-    "lastUpdatedAt": "2026-12-15T12:14:57.214Z"
-  },
-  {
-    "id": "shop-mxoo1yxo-janlbyqd",
-    "value": "صوص رانش",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-12-15T12:16:58.140Z",
-    "lastUpdatedAt": "2026-12-15T12:16:58.140Z"
-  },
-  {
     "id": "shop-mxoo2s7t-fysowkqs",
     "value": "جبنة كيري او المراعي او مزارع دينا",
     "quantity": 1,
@@ -61,5 +7,14 @@
     "fulfilled": 0,
     "createdAt": "2026-12-15T12:17:36.089Z",
     "lastUpdatedAt": "2026-12-15T12:17:36.089Z"
+  },
+  {
+    "id": "shop-mxop80jk-22lsup0i",
+    "value": "توست",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-15T12:49:39.774Z",
+    "lastUpdatedAt": "2026-12-15T12:49:39.774Z"
   }
 ]
