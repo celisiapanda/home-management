@@ -16,5 +16,23 @@
     "fulfilled": 0,
     "createdAt": "2026-12-15T12:49:39.774Z",
     "lastUpdatedAt": "2026-12-15T12:49:39.774Z"
+  },
+  {
+    "id": "shop-mxthjk3v-ypawio3r",
+    "value": "أرز",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-18T21:13:32.299Z",
+    "lastUpdatedAt": "2026-12-18T21:13:32.299Z"
+  },
+  {
+    "id": "shop-mxthjwz2-1ud4w3rz",
+    "value": "مكرونة اسباجتي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-18T21:13:48.974Z",
+    "lastUpdatedAt": "2026-12-18T21:13:48.974Z"
   }
 ]
