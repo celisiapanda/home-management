@@ -9,15 +9,6 @@
     "lastUpdatedAt": "2026-12-15T12:17:36.089Z"
   },
   {
-    "id": "shop-mxop80jk-22lsup0i",
-    "value": "توست",
-    "quantity": 1,
-    "priority": 0,
-    "fulfilled": 0,
-    "createdAt": "2026-12-15T12:49:39.774Z",
-    "lastUpdatedAt": "2026-12-15T12:49:39.774Z"
-  },
-  {
     "id": "shop-mxthjk3v-ypawio3r",
     "value": "أرز",
     "quantity": 1,
@@ -34,5 +25,41 @@
     "fulfilled": 0,
     "createdAt": "2026-12-18T21:13:48.974Z",
     "lastUpdatedAt": "2026-12-18T21:13:48.974Z"
+  },
+  {
+    "id": "shop-mxvq2yop-tkzjawrp",
+    "value": "زيت قلي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T10:48:06.937Z",
+    "lastUpdatedAt": "2026-12-20T10:48:06.937Z"
+  },
+  {
+    "id": "shop-mxvq3b8j-7wqv6rcy",
+    "value": "جبنة رومي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T10:48:23.203Z",
+    "lastUpdatedAt": "2026-12-20T10:48:23.203Z"
+  },
+  {
+    "id": "shop-mxvq3hzd-r9kx4lkz",
+    "value": "بيض",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T10:48:31.945Z",
+    "lastUpdatedAt": "2026-12-20T10:48:31.945Z"
+  },
+  {
+    "id": "shop-mxvq3rmq-riio9ofp",
+    "value": "لبن",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T10:48:44.450Z",
+    "lastUpdatedAt": "2026-12-20T10:48:44.450Z"
   }
 ]
