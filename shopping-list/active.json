@@ -61,5 +61,14 @@
     "fulfilled": 0,
     "createdAt": "2026-12-20T10:48:44.450Z",
     "lastUpdatedAt": "2026-12-20T10:48:44.450Z"
+  },
+  {
+    "id": "shop-mxvq5ap7-e0kob1et",
+    "value": "عيش بلدي",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T10:49:55.819Z",
+    "lastUpdatedAt": "2026-12-20T10:49:55.819Z"
   }
 ]
