@@ -70,5 +70,14 @@
     "fulfilled": 0,
     "createdAt": "2026-12-20T10:49:55.819Z",
     "lastUpdatedAt": "2026-12-20T10:49:55.819Z"
+  },
+  {
+    "id": "shop-mxvqxv33-qsvhwwna",
+    "value": "دقيق وبقسماط ناعم",
+    "quantity": 1,
+    "priority": 0,
+    "fulfilled": 0,
+    "createdAt": "2026-12-20T11:12:08.607Z",
+    "lastUpdatedAt": "2026-12-20T11:12:08.607Z"
   }
 ]
